@@ -3,7 +3,8 @@
 
 
 
-```store = {
+```
+store = {
   session: {},
   groups: {
     allGroups: {
